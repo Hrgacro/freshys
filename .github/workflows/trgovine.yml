@@ -1,0 +1,31 @@
+# Analiza (grana analiza/trgovine): proizvodi svih trgovina iz javnih cjenika (dnevna arhiva cijene.dev), za provjeru
+# koji se sastojci recepata mogu kupiti u običnim trgovinama. Ne dira stranicu ni aplikaciju.
+name: Proizvodi trgovina
+on:
+  workflow_dispatch:
+  push:
+    branches: [analiza/trgovine]
+    paths: ['.github/workflows/trgovine.yml', 'tools/trgovine/sazmi.py']
+permissions:
+  contents: write
+jobs:
+  sazmi:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: analiza/trgovine }
+      - name: Preuzmi najnoviju dnevnu arhivu
+        run: |
+          curl -fsS https://api.cijene.dev/v0/list -o list.json
+          python3 -c "import json; a=json.load(open('list.json'))['archives']; a=[x for x in a if x['size']>50e6] or a; print(a[0]['url']); open('url.txt','w').write(a[0]['url']); print([(x['date'],x['size']) for x in a[:5]])"
+          curl -fsSL "$(cat url.txt)" -o arhiva.zip
+          ls -la arhiva.zip
+      - name: Sažmi po lancu
+        run: python3 tools/trgovine/sazmi.py arhiva.zip podaci/trgovine && du -sh podaci/trgovine && cat podaci/trgovine/lanci.json
+      - name: Spremi u granu
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add podaci/trgovine
+          git commit -m "Proizvodi trgovina iz $(basename $(cat url.txt))" && git push origin HEAD:analiza/trgovine
