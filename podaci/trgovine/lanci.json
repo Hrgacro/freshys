@@ -1,0 +1,190 @@
+{
+ "arhiva": "arhiva.zip",
+ "lanci": {
+  "bipa": {
+   "poslovnica": 153,
+   "u_osijeku": 4,
+   "proizvoda": 25374
+  },
+  "boso": {
+   "poslovnica": 281,
+   "u_osijeku": 1,
+   "proizvoda": 12713
+  },
+  "branka": {
+   "poslovnica": 2,
+   "u_osijeku": 0,
+   "proizvoda": 16874
+  },
+  "bure": {
+   "poslovnica": 3,
+   "u_osijeku": 0,
+   "proizvoda": 15844
+  },
+  "djelo_vodice": {
+   "poslovnica": 38,
+   "u_osijeku": 0,
+   "proizvoda": 20281
+  },
+  "dm": {
+   "poslovnica": 1,
+   "u_osijeku": 0,
+   "proizvoda": 21835
+  },
+  "dukat": {
+   "poslovnica": 6,
+   "u_osijeku": 1,
+   "proizvoda": 417
+  },
+  "eurospin": {
+   "poslovnica": 45,
+   "u_osijeku": 2,
+   "proizvoda": 4031
+  },
+  "gavranovic": {
+   "poslovnica": 179,
+   "u_osijeku": 0,
+   "proizvoda": 16094
+  },
+  "ina": {
+   "poslovnica": 391,
+   "u_osijeku": 8,
+   "proizvoda": 2353
+  },
+  "inovine": {
+   "poslovnica": 193,
+   "u_osijeku": 1,
+   "proizvoda": 9676
+  },
+  "jadranka_trgovina": {
+   "poslovnica": 19,
+   "u_osijeku": 0,
+   "proizvoda": 33749
+  },
+  "kaufland": {
+   "poslovnica": 53,
+   "u_osijeku": 2,
+   "proizvoda": 37198
+  },
+  "konzum": {
+   "poslovnica": 573,
+   "u_osijeku": 13,
+   "proizvoda": 50404
+  },
+  "ktc": {
+   "poslovnica": 35,
+   "u_osijeku": 0,
+   "proizvoda": 47038
+  },
+  "lidl": {
+   "poslovnica": 115,
+   "u_osijeku": 3,
+   "proizvoda": 13376
+  },
+  "lorenco": {
+   "poslovnica": 2,
+   "u_osijeku": 0,
+   "proizvoda": 19191
+  },
+  "metro": {
+   "poslovnica": 10,
+   "u_osijeku": 1,
+   "proizvoda": 19602
+  },
+  "mueller": {
+   "poslovnica": 95,
+   "u_osijeku": 0,
+   "proizvoda": 135869
+  },
+  "ntl": {
+   "poslovnica": 342,
+   "u_osijeku": 34,
+   "proizvoda": 18008
+  },
+  "petcentar": {
+   "poslovnica": 28,
+   "u_osijeku": 1,
+   "proizvoda": 17325
+  },
+  "petrol": {
+   "poslovnica": 202,
+   "u_osijeku": 7,
+   "proizvoda": 4200
+  },
+  "pivac": {
+   "poslovnica": 190,
+   "u_osijeku": 0,
+   "proizvoda": 9344
+  },
+  "plodine": {
+   "poslovnica": 154,
+   "u_osijeku": 2,
+   "proizvoda": 77779
+  },
+  "ribola": {
+   "poslovnica": 108,
+   "u_osijeku": 0,
+   "proizvoda": 30055
+  },
+  "roto": {
+   "poslovnica": 9,
+   "u_osijeku": 1,
+   "proizvoda": 9201
+  },
+  "spar": {
+   "poslovnica": 142,
+   "u_osijeku": 5,
+   "proizvoda": 44167
+  },
+  "stanic": {
+   "poslovnica": 31,
+   "u_osijeku": 0,
+   "proizvoda": 2609
+  },
+  "stridon": {
+   "poslovnica": 41,
+   "u_osijeku": 0,
+   "proizvoda": 32216
+  },
+  "studenac": {
+   "poslovnica": 1049,
+   "u_osijeku": 10,
+   "proizvoda": 37019
+  },
+  "tisak": {
+   "poslovnica": 557,
+   "u_osijeku": 26,
+   "proizvoda": 11146
+  },
+  "tommy": {
+   "poslovnica": 87,
+   "u_osijeku": 0,
+   "proizvoda": 24655
+  },
+  "trgocentar": {
+   "poslovnica": 95,
+   "u_osijeku": 0,
+   "proizvoda": 80904
+  },
+  "trgovina-krk": {
+   "poslovnica": 755,
+   "u_osijeku": 0,
+   "proizvoda": 54289
+  },
+  "vrutak": {
+   "poslovnica": 9,
+   "u_osijeku": 0,
+   "proizvoda": 17192
+  },
+  "zabac": {
+   "poslovnica": 2,
+   "u_osijeku": 0,
+   "proizvoda": 2182
+  },
+  "zoocity": {
+   "poslovnica": 67,
+   "u_osijeku": 3,
+   "proizvoda": 8220
+  }
+ }
+}
